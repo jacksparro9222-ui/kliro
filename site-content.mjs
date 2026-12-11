@@ -142,6 +142,31 @@ export const services = [
       ['Is maintenance only about fixing bugs?', 'No. It can also include performance, usability, content workflows and carefully prioritized new features.'],
       ['How is ongoing work prioritized?', 'We look at business impact, user friction, technical risk and effort together before deciding what to tackle next.']
     ], related: ['enterprise-web-development', 'software-modernization'], industries: ['retail-ecommerce', 'saas-technology']
+  },
+  {
+    slug: 'voice-ai-agents', title: 'AI voice agents', seoTitle: 'AI Voice Agent Development | Klirolabs', short: 'AI voice agents that handle routine conversations and connect callers to the right next step.',
+    eyebrow: '07 / CONVERSATIONAL AI', accent: 'Make every conversation more useful.',
+    intro: 'Design and build voice agents for inbound support, appointment requests and repetitive enquiries, with clear handoffs to your people when a conversation needs judgment.',
+    description: 'Klirolabs builds custom voice AI agents for customer support, lead qualification and business workflows, with human handoff, system integrations and safeguards.',
+    problems: [
+      ['Calls arrive faster than teams can respond', 'Routine questions and requests create queues, missed calls and interruptions.'],
+      ['Customers repeat the same information', 'Disconnected phone and support systems make simple requests feel harder than they should.'],
+      ['Automation needs a safe handoff', 'Some conversations need a person, and callers should reach one without starting over.']
+    ],
+    deliverables: [
+      ['Voice agent design', 'Conversation flows, tone and boundaries shaped around the people who call.'],
+      ['Inbound call automation', 'Agents that answer approved questions, capture details and route common requests.'],
+      ['Business system integrations', 'Connect call outcomes with calendars, CRM, helpdesk or other agreed systems.'],
+      ['Human escalation and review', 'Clear transfers, fallbacks and monitoring for conversations that need human judgment.']
+    ],
+    approach: 'We begin with the calls, policies and systems involved. Then we define what the agent may answer or do, what it must not do, how it confirms key details and when it hands the conversation to a person. We test realistic call paths and failure cases before launch.',
+    considerations: ['Approved knowledge and response boundaries', 'Caller consent and data retention requirements', 'Latency, interruptions and speech recognition quality', 'Human transfer paths and after-hours behavior', 'Call logs, evaluation and ongoing monitoring'],
+    faqs: [
+      ['What can a voice AI agent handle?', 'It can support defined, repeatable conversations such as answering approved questions, collecting enquiry details, routing callers or requesting appointments. Scope depends on your workflows and systems.'],
+      ['Can callers reach a person?', 'Yes. We design escalation rules so the agent can transfer a call or capture context for human follow-up when a request is unclear, sensitive or outside its role.'],
+      ['Can it connect to our CRM or calendar?', 'It can integrate with agreed systems when suitable APIs and permissions are available. We confirm the data flow and safeguards during discovery.'],
+      ['Will the agent replace our support team?', 'The service is designed around your chosen use cases. Many teams use voice agents for routine requests while people handle complex or sensitive conversations.']
+    ], related: ['custom-software-development', 'business-process-automation'], industries: ['saas-technology', 'professional-services']
   }
 ];
 
